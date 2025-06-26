@@ -1,0 +1,55 @@
+.theme-dark,
+.theme-light {
+  .view-content {
+    /* 0.25rem decrements aren't noticeable enough, so we use 0.25rem decrements. This makes H6 the
+    same size as normal text, so we give that a bold weight. H5 is not used. */
+    --header-spacing: 1rem;
+    --h1-size: 2.75rem;
+    --h2-size: 2.25rem;
+    --h3-size: 1.75rem;
+    --h4-size: 1.25rem;
+    /* --h5-size: 1.5rem; */ /* Not used */
+    --h6-size: 1rem;
+
+    --h6-weight: bold;
+
+    .HyperMD-header {
+      --p-spacing: 0;
+    }
+
+    .HyperMD-header-1 {
+      color: var(--color-accent);
+    }
+
+    /* Used as a visual indicator to communicate that this header shouldn't be used */
+    .HyperMD-header-5 {
+      opacity: 0.25;
+    }
+
+    /* .HyperMD-header-1,
+    .HyperMD-header-2,
+    .HyperMD-header-3,
+    .HyperMD-header-4,
+    .HyperMD-header-5 {
+      &:not(:first-child) {
+        padding-top: calc(var(--header-spacing) * 2) !important;
+        /* Adding a margin-top breaks the ability to click inside the header line */
+        /* margin-top: var(--header-spacing) !important; */
+      }
+    } */
+  }
+}
+
+.markdown-source-view.mod-cm6 .cm-content {
+  & > .HyperMD-header-1 {
+    color: var(--color-accent);
+  }
+
+  [contenteditable="false"] + div.cm-line.HyperMD-header {
+    margin-top: 0 !important;
+  }
+}
+
+.external-link {
+  display: none;
+}
