@@ -1,0 +1,48 @@
+.theme-dark,
+.theme-light {
+  .view-content {
+    /* 0.25rem decrements aren't noticeable enough, so we use 0.25rem decrements. This makes H6 the
+    same size as normal text, so we give that a bold weight. H5 is not used. */
+    --header-spacing: 1rem;
+    --h1-size: 2.75rem;
+    --h2-size: 2.25rem;
+    --h3-size: 1.75rem;
+    --h4-size: 1.25rem;
+    --h5-size: 1rem;
+    /* --h6-size: 1rem; */ /* Not used */
+
+    --h5-weight: bold;
+    --h5-variant: normal;
+
+    --code-background: rgb(50, 50, 50);
+
+    --link-external-color: #a9cfca;
+
+    .HyperMD-header {
+      padding: 0;
+      font-weight: normal;
+    }
+
+    .HyperMD-header-1 {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .HyperMD-header-5 {
+      font-weight: var(--h5-weight);
+    }
+
+    /* Used as a visual indicator to communicate that this header shouldn't be used */
+    .HyperMD-header-6 {
+      opacity: 0.25;
+    }
+  }
+}
+
+.external-link {
+  display: none;
+}
+
+.hltr-grey {
+  background: none !important;
+  color: gray !important;
+}
